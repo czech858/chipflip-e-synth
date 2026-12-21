@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=CHIPFLIP ESYNTH
+GenericName=Chiptune Workstation
+Comment=Chiptune synth, tracker sequencer and sampler
+Exec=chipflip-esynth
+Terminal=true
+Categories=AudioVideo;Audio;Music;
+Keywords=chiptune;tracker;synth;sampler;music;

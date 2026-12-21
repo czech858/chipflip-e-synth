@@ -1,0 +1,10 @@
+This package was built from the chipflip esynth source tree.
+
+Copyright (c) 2026 CHIPFLIP
+
+No license has been declared for this project yet. All rights are reserved by
+the author until a license is added to the source repository.
+
+The Game Boy sound behavior was implemented from documentation and from
+studying the sound driver of the Pokemon Pinball disassembly; no ROM data is
+included in this package.

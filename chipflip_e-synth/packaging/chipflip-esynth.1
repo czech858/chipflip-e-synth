@@ -1,0 +1,59 @@
+.TH CHIPFLIP-ESYNTH 1 "2026-12-21" "chipflip 0.2.0" "User Commands"
+.SH NAME
+chipflip-esynth \- chiptune synth, tracker sequencer and sampler TUI
+.SH SYNOPSIS
+.B chipflip-esynth
+.SH DESCRIPTION
+.B CHIPFLIP ESYNTH
+is a terminal chiptune workstation. It combines a synthesizer
+(square with Game Boy duty cycles, sine, sawtooth, triangle, Game Boy noise
+and 32-step wave channel), a tracker style sequencer with live editing, and a
+WAV sampler with 16 slots.
+.PP
+The interface is drawn with ratatui and works in any modern terminal
+(developed against kitty). Audio is 44.1 kHz stereo.
+.SH KEYS
+.TP
+.B SPACE
+Play or stop.
+.TP
+.B F1 .. F5
+Switch between sequencer, instrument editor, sampler, mixer and scope.
+.TP
+.B CTRL+S / CTRL+O
+Save or load
+.I chipflip-song.json
+in the current directory.
+.TP
+.B CTRL+E
+Render the song to
+.I chipflip-export.wav.
+.TP
+.B CTRL+Q
+Quit.
+.PP
+In the sequencer, the piano keyboard is mapped to the QWERTY rows
+.RB ( z s x d c ... ).
+.SH ENVIRONMENT
+.TP
+.B SDL_AUDIODRIVER
+Selects the SDL2 audio backend (for example
+.IR pulseaudio ,
+.IR pipewire ,
+.IR jack
+or
+.IR alsa ).
+.TP
+.B CHIPFLIP_AUDIO_DEVICE
+Case-insensitive substring of the ALSA output device name to prefer when the
+raw ALSA fallback is used.
+.SH FILES
+.TP
+.I chipflip-song.json
+Song saved by the user.
+.TP
+.I chipflip-export.wav
+Offline render of the current song.
+.SH SEE ALSO
+.BR aplay (1),
+.BR alsamixer (1)
